@@ -1,6 +1,7 @@
 # Tasks
 
-[!IMPORTANT] Don't confuse with assignments
+> [!IMPORTANT]
+> Don't confuse with assignments
 
 Two types of tasks are available in the JIkvict:
 1. **Single file** - a task which solution is a single file. Suitable for simple algorithms.
@@ -30,7 +31,9 @@ tasks/
 │   │   │   ├── whole project structure
 │   │   ├── Task1.md
 ```
-[!IMPORTANT] Always use `org.jikvict.tasks` as a package name for tasks. This is required!
+
+> [!IMPORTANT] 
+> Always use `org.jikvict.tasks` as a package name for tasks. This is required!
 
 <details>
 <summary>Single file task</summary>
@@ -38,7 +41,8 @@ Every task consists of two files:
 - `Task1.java` - a file with the task default structure. It should contain a class with the same name as the task.
 - `Task1.md` - a file with the task description. This file will be used in all interfaces to display the task description.
 
-[!IMPORTANT] All content of any `task*` directory will be delivered to the user (It will be nicely wrapped in the project structure).
+> [!IMPORTANT]
+> All content of any `task*` directory will be delivered to the user (It will be nicely wrapped in the project structure).
 
 </details>
 
@@ -49,6 +53,7 @@ This task must have strict structure:
 - `task-source` - a directory with the project source code. This directory should contain the whole project structure.
 - `Task1.md` - a file with the task description. This file will be used in all interfaces to display the task description.
 
-[!IMPORTANT] `task-source` contains the whole project (with gradle etc.) this will provide maximum flexibility for tasks. As it possibly can test knowledge of the user about some specific library or framework.
+> [!IMPORTANT] 
+> `task-source` contains the whole project (with gradle etc.) this will provide maximum flexibility for tasks. As it possibly can test knowledge of the user about some specific library or framework.
 </details>
 
